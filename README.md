@@ -1,13 +1,19 @@
- <div align="center">
+<div align="center">
 
 <a href="https://github.com/mrhrafi3">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=MRH%20RAFI&fontSize=52&fontColor=58d68d&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Mobile%20App%20Developer&descSize=16&descAlignY=60" width="100%" alt="Mrh Rafi — Flutter Developer" />
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/mrhrafi">LinkedIn</a> ·
-  <a href="mailto:mrhrafi99@gmail.com">Email</a> ·
-  <a href="https://github.com/mrhrafi3?tab=followers">GitHub Followers</a>
+  <a href="https://mrhrafi.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/mrhrafi">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mrhrafi99@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 </div>
@@ -76,7 +82,7 @@ I'm also strengthening my skills in **C++, Data Structures & Algorithms, and mod
 </a>
 
 <a href="https://github.com/mrhrafi3">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=mrhrafi3&layout=compact&hide_border=true&bg_color=0d1117&title_color=58d68d&text_color=c9d1d9&langs_count=6" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=mrhrafi3&layout=compact&hide_border=true&bg_color=0d1117&title_color=58d68d&text_color=c9d1d9&langs_count=6" alt="Most used programming languages" />
 </a>
 
 </div>
@@ -93,15 +99,17 @@ I'm also strengthening my skills in **C++, Data Structures & Algorithms, and mod
 
 ## Connect
 
+I'm always interested in learning, building useful software, and connecting with other developers.
+
 <p align="center">
-  <a href="[https://mrh-rafi.vercel.app](https://mrh-rafi-portfolio.vercel.app)/">
-    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=58d68d" alt="Portfolio" />
+  <a href="https://mrhrafi.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
   </a>
   <a href="https://www.linkedin.com/in/mrhrafi">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
   <a href="mailto:mrhrafi99@gmail.com">
-    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact" />
   </a>
 </p>
 
