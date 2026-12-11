@@ -1,127 +1,150 @@
-<div align="center">
+ <div align="center">
 
 <a href="https://github.com/mrhrafi3">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=MRH%20RAFI&fontSize=52&fontColor=58d68d&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Mobile%20App%20Developer&descSize=16&descAlignY=60" width="100%" alt="Mrh Rafi — Flutter Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0d1117,50:10251d,100:0d1117&text=MRH%20RAFI&fontSize=65&fontColor=58D68D&fontAlignY=42&desc=Flutter%20Developer%20%7C%20Software%20Engineer&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="MRH RAFI" />
 </a>
 
-<p>
-  <a href="https://mrhrafi.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/mrhrafi">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mrhrafi99@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58D68D&center=true&vCenter=true&width=550&lines=Building+Modern+Mobile+Experiences;Flutter+%26+Dart+Developer;Turning+Ideas+Into+Real+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
+
+<br/><br/>
+
+<a href="https://mrhrafi.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-58D68D?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/mrhrafi">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:mrhrafi99@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mrhrafi3&style=flat-square&color=58D68D&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## About
+## `01` — About Me
 
-I'm **Rafi**, a developer focused on building mobile applications with **Flutter and Dart**.
+<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/>
 
-I enjoy creating intuitive user interfaces, developing practical applications, and refining the details that make digital experiences feel polished.
+Hey! I'm **Rafi**, a developer passionate about building modern, intuitive, and meaningful software.
 
-I'm also strengthening my skills in **C++, Data Structures & Algorithms, and modern web development** while continuously exploring new tools and technologies.
+My primary focus is **Flutter & Dart**, where I enjoy developing cross-platform mobile applications with clean interfaces, smooth interactions, and practical functionality.
 
-- **Primary focus:** Flutter & Dart
-- **Problem solving:** C++ and Data Structures & Algorithms
-- **Web development:** HTML, CSS, JavaScript, and React
-- **Tools:** VS Code, Git, GitHub, and Linux
+Beyond mobile development, I'm continuously improving my programming fundamentals, problem-solving abilities, and understanding of modern software development.
 
-## Tech Stack
+- **Primary Focus:** Flutter & Dart
+- **Problem Solving:** C++ & Data Structures
+- **Web Development:** JavaScript, React & Vite
+- **Exploring:** Python & Modern Software Engineering
+- **Environment:** macOS & Linux
 
-**Mobile Development**
+<br clear="right"/>
+
+---
+
+## `02` — Tech Stack
+
+Technologies and tools I work with:
+
+### Mobile Development
 
 <p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Flutter, Dart and Firebase"/>
 </p>
 
-**Programming Languages**
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark" alt="C++, Python and JavaScript"/>
 </p>
 
-**Web Development**
+### Web Development
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="HTML, CSS, React and Vite"/>
 </p>
 
-**Tools & Platforms**
+### Tools & Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,apple,vercel&theme=dark" alt="Git, GitHub, VS Code, Linux, Apple and Vercel"/>
 </p>
 
 ---
 
-## GitHub Statistics
+## `03` — Featured Project
 
 <div align="center">
 
-<a href="https://github.com/mrhrafi3">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=mrhrafi3&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58d68d&icon_color=58d68d&text_color=c9d1d9&include_all_commits=true" alt="GitHub statistics" />
-</a>
-
-<a href="https://github.com/mrhrafi3">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=mrhrafi3&layout=compact&hide_border=true&bg_color=0d1117&title_color=58d68d&text_color=c9d1d9&langs_count=6" alt="Most used programming languages" />
+<a href="https://github.com/MrhRafi3/PRIME">
+  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=MrhRafi3&repo=PRIME&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58D68D&icon_color=58D68D" alt="PRIME Project"/>
 </a>
 
 </div>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=mrhrafi3&bg_color=0d1117&color=58d68d&line=58d68d&point=c9d1d9&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity" />
-</div>
+**PRIME** — A local-first personal AI assistant project focused on privacy, intelligent interactions, and a native desktop experience.
+
+---
+
+## `04` — GitHub Analytics
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=mrhrafi3&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58D68D&fire=58D68D&currStreakLabel=58D68D" alt="GitHub contribution streak" />
+
+<a href="https://github.com/mrhrafi3">
+  <img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=mrhrafi3&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58D68D&icon_color=58D68D&text_color=C9D1D9&include_all_commits=true&rank_icon=github" alt="GitHub Statistics"/>
+</a>
+
+<a href="https://github.com/mrhrafi3">
+  <img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=mrhrafi3&layout=compact&hide_border=true&bg_color=0D1117&title_color=58D68D&text_color=C9D1D9&langs_count=6" alt="Top Languages"/>
+</a>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=mrhrafi3&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58D68D&fire=58D68D&currStreakLabel=58D68D&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=mrhrafi3&bg_color=0D1117&color=58D68D&line=58D68D&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph"/>
+
 </div>
 
 ---
 
-## Connect
+## `05` — Let's Connect
 
-I'm always interested in learning, building useful software, and connecting with other developers.
-
-<p align="center">
-  <a href="https://mrhrafi.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
-  </a>
-  <a href="https://www.linkedin.com/in/mrhrafi">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-  <a href="mailto:mrhrafi99@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://instagram.com/mrhrafi3">Instagram</a> ·
-  <a href="https://youtube.com/@rafstrike">YouTube</a> ·
-  <a href="https://pinterest.com/mrhrafi3">Pinterest</a> ·
-  <a href="https://x.com/MRHRAFI3">X</a>
-</p>
+I'm always open to connecting with developers, exchanging ideas, learning new technologies, and building something meaningful.
 
 <div align="center">
 
-*Building with curiosity. Improving with every commit.*
+<a href="https://mrhrafi.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-58D68D?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/mrhrafi">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:mrhrafi99@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+
+<br/><br/>
+
+<a href="https://instagram.com/mrhrafi3">Instagram</a> ·
+<a href="https://youtube.com/@rafstrike">YouTube</a> ·
+<a href="https://pinterest.com/mrhrafi3">Pinterest</a> ·
+<a href="https://x.com/MRHRAFI3">X</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10251d,100:0d1117&height=100&section=footer" width="100%" alt="Footer"/>
+
+**BUILD • LEARN • CREATE • REPEAT**
+
+<sub>Designed with passion by MRH RAFI</sub>
 
 </div>
