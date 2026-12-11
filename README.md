@@ -96,24 +96,31 @@ Technologies and tools I work with:
 
 <div align="center">
 
-<a href="https://github.com/mrhrafi3">
-  <img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=mrhrafi3&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58D68D&icon_color=58D68D&text_color=C9D1D9&include_all_commits=true&rank_icon=github" alt="GitHub Statistics"/>
-</a>
+<!-- Contribution Graph -->
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrhrafi3&bg_color=0D1117&color=58D68D&line=58D68D&point=FFFFFF&area=true&area_color=14532D&hide_border=true&custom_title=CONTRIBUTION%20TIMELINE" alt="GitHub Contribution Timeline"/>
 
-<a href="https://github.com/mrhrafi3">
-  <img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=mrhrafi3&layout=compact&hide_border=true&bg_color=0D1117&title_color=58D68D&text_color=C9D1D9&langs_count=6" alt="Top Languages"/>
-</a>
+<br/>
 
-<br/><br/>
+<!-- GitHub Stats -->
+<img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=mrhrafi3&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58D68D&icon_color=58D68D&text_color=C9D1D9&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=mrhrafi3&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58D68D&fire=58D68D&currStreakLabel=58D68D&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
+<img height="180" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=mrhrafi3&layout=compact&hide_border=true&bg_color=0D1117&title_color=58D68D&text_color=C9D1D9&langs_count=6" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=mrhrafi3&bg_color=0D1117&color=58D68D&line=58D68D&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph"/>
+<!-- Contribution Streak -->
+<img width="90%" src="https://streak-stats.demolab.com?user=mrhrafi3&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58D68D&fire=58D68D&currStreakLabel=58D68D&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<!-- Contribution Calendar -->
+<img width="100%" src="https://ghchart.rshah.org/58D68D/mrhrafi3" alt="GitHub Contribution Calendar"/>
+
+<br/>
+
+<sub>Every contribution tells a story. Keep building, keep growing.</sub>
 
 </div>
-
 ---
 
 ## `05` — Let's Connect
